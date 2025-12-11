@@ -1,0 +1,21 @@
+﻿apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: k8spspdisallowprivileged
+spec:
+  crd:
+    spec:
+      names:
+        kind: K8sPSPDisallowPrivileged
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package k8spsp
+        violation[{"msg": msg}] {
+          input.review.object.spec.containers[_].securityContext.privileged
+          msg := "Privileged containers are not allowed by Gatekeeper policy."
+        }
+        violation[{"msg": msg}] {
+          input.review.object.spec.initContainers[_].securityContext.privileged
+          msg := "Privileged init containers are not allowed by Gatekeeper policy."
+        }

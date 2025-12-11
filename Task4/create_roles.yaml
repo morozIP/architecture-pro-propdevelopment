@@ -1,0 +1,44 @@
+# 1. Роль: propdev-viewer (Namespace-scoped Role)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  namespace: propdevelopment
+  name: propdev-viewer
+rules:
+- apiGroups: ["", "extensions", "apps", "networking.k8s.io"]
+  resources: ["pods", "deployments", "services", "configmaps", "ingresses"]
+  verbs: ["get", "list", "watch"]
+---
+# 2. Роль: propdev-developer (Namespace-scoped Role)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  namespace: propdevelopment
+  name: propdev-developer
+rules:
+- apiGroups: ["", "extensions", "apps", "networking.k8s.io"]
+  resources: ["pods", "deployments", "services", "configmaps", "ingresses", "persistentvolumeclaims"]
+  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+---
+# 3. Роль: propdev-secrets-reader (Namespace-scoped Role)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  namespace: propdevelopment
+  name: propdev-secrets-reader
+rules:
+- apiGroups: [""]
+  resources: ["secrets"]
+  verbs: ["get", "list", "watch"]
+---
+# 4. Роль: propdev-cluster-admin (Cluster-scoped Role)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: propdev-cluster-admin
+rules:
+- apiGroups: ["*"]
+  resources: ["*"]
+  verbs: ["*"]
+- nonResourceURLs: ["/api/*", "/apis/*"]
+  verbs: ["get"]

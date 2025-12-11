@@ -1,0 +1,169 @@
+<mxfile host="Electron" agent="PropDevelopment Mindmap Generator" border="50" scale="3" compressed="false" locked="false" version="24.7.17">
+    <diagram name="Data Security Mindmap (Monochrome)" id="PropDev_DS_Monochrome">
+        <mxGraphModel dx="1200" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="1600" background="none" math="1" shadow="0">
+            <root>
+                <mxCell id="X5NqExCQtvZxIxQ7pmgY-0"/>
+                <mxCell id="1" parent="X5NqExCQtvZxIxQ7pmgY-0"/>
+                
+                <mxCell id="center" value="&lt;b&gt;Безопасность данных&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#212529;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=18;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="550" width="200" height="50" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L1_Public" value="&lt;b&gt;ПУБЛИЧНЫЕ ДАННЫЕ&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#6C757D;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=14;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="200" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_center_public" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C757D;" parent="1" source="center" target="L1_Public" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L2_Public_Data" value="Описание ЖК, планировки, цены (Онлайн-витрина)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#495057;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="200" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L1_L2_P" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L1_Public" target="L2_Public_Data" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L3_Public_Risk" value="Искажение данных &lt;b&gt;[Средний]&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#FFC107;fontColor=#000000;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=12;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="200" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L2_L3_P" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L2_Public_Data" target="L3_Public_Risk" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L4_Public_Reason" value="Влияет на репутацию и юридические риски при продаже. Не критично для непрерывности бизнеса." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DEE2E6;strokeColor=#495057;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="190" width="280" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L3_L4_P" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L3_Public_Risk" target="L4_Public_Reason" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L1_Internal" value="&lt;b&gt;ВНУТРЕННИЕ ДАННЫЕ&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#6C757D;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=14;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="380" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_center_internal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C757D;" parent="1" source="center" target="L1_Internal" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L2_Internal_Data" value="Планы, история ремонтов ЖК; Обезличенные данные BI/Отчетности." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#495057;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="380" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L1_L2_I" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L1_Internal" target="L2_Internal_Data" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L3_Internal_Risk" value="Некачественные данные &lt;b&gt;[Средний]&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#FFC107;fontColor=#000000;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=12;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="380" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L2_L3_I" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L2_Internal_Data" target="L3_Internal_Risk" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L4_Internal_Reason" value="Влияет на операционную эффективность. Некачественные данные о ремонте приводят к неверному планированию." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DEE2E6;strokeColor=#495057;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="370" width="280" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L3_L4_I" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L3_Internal_Risk" target="L4_Internal_Reason" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L1_Confidential" value="&lt;b&gt;КОНФИДЕНЦИАЛЬНЫЕ ДАННЫЕ&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#6C757D;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=14;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="650" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_center_confidential" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C757D;" parent="1" source="center" target="L1_Confidential" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L2_Conf_Data_Leak" value="ПДн клиентов/собственников (client-mart-app/CRM), данные о бронировании." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#495057;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="600" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L1_L2_CL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L1_Confidential" target="L2_Conf_Data_Leak" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L3_Conf_Risk_Leak" value="Утечка данных &lt;b&gt;[Высокий]&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#DC3545;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=12;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="600" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L2_L3_CL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L2_Conf_Data_Leak" target="L3_Conf_Risk_Leak" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L4_Conf_Reason_Leak" value="Прямое нарушение 152-ФЗ. Высокая угроза штрафов, исков и репутационного ущерба (подтверждено инцидентами)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DEE2E6;strokeColor=#495057;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="590" width="280" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L3_L4_CL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L3_Conf_Risk_Leak" target="L4_Conf_Reason_Leak" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L2_Conf_Data_Corrupt" value="Данные API интеграции с партнерами (УК), финансовые транзакции (tenant-core-app)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#495057;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="700" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L1_L2_CC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L1_Confidential" target="L2_Conf_Data_Corrupt" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L3_Conf_Risk_Corrupt" value="Искажение данных &lt;b&gt;[Высокий]&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#DC3545;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=12;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="700" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L2_L3_CC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L2_Conf_Data_Corrupt" target="L3_Conf_Risk_Corrupt" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L4_Conf_Reason_Corrupt" value="Проблема с API: возможность изменения данных клиентов/ЖК другой УК. Прямое влияние на юридическую чистоту онлайн-сделок." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DEE2E6;strokeColor=#495057;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="690" width="280" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L3_L4_CC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L3_Conf_Risk_Corrupt" target="L4_Conf_Reason_Corrupt" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L1_Secret" value="&lt;b&gt;СЕКРЕТНЫЕ ДАННЫЕ&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#6C757D;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=14;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="870" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_center_secret" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C757D;" parent="1" source="center" target="L1_Secret" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L2_Secret_Data_Control" value="Ключи/токены интеграции с Госорганами; Учетные данные AD; Данные 'Умного дома'." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#495057;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="820" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L1_L2_SL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L1_Secret" target="L2_Secret_Data_Control" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L3_Secret_Risk_Control" value="Потеря контроля &lt;b&gt;[Высокий]&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#DC3545;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=12;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="820" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L2_L3_SL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L2_Secret_Data_Control" target="L3_Secret_Risk_Control" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <mxCell id="L4_Secret_Reason_Control" value="Компрометация AD/ключей 'Умного дома' (запирающее устройство) ведет к потере контроля над системой и угрозе безопасности жильцов." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DEE2E6;strokeColor=#495057;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="810" width="280" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L3_L4_SL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L3_Secret_Risk_Control" target="L4_Secret_Reason_Control" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L2_Secret_Data_Deval" value="Коммерческая тайна (стратегические BI/ML/AI модели, ценовая политика)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#495057;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="920" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L1_L2_SC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L1_Secret" target="L2_Secret_Data_Deval" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L3_Secret_Risk_Deval" value="Обесценивание данных &lt;b&gt;[Высокий]&lt;/b&gt;" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=none;strokeWidth=1;fillColor=#DC3545;fontColor=#FFFFFF;whiteSpace=wrap;align=center;verticalAlign=middle;spacingLeft=0;fontStyle=1;fontSize=12;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="850" y="920" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L2_L3_SC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L2_Secret_Data_Deval" target="L3_Secret_Risk_Deval" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                
+                <mxCell id="L4_Secret_Reason_Deval" value="Текущие проблемы управления потоками данных блокируют стратегическое развитие BI/ML/AI, что препятствует получению будущей прибыли." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DEE2E6;strokeColor=#495057;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="910" width="280" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="E_L3_L4_SC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ADB5BD;" parent="1" source="L3_Secret_Risk_Deval" target="L4_Secret_Reason_Deval" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

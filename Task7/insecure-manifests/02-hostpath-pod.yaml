@@ -1,0 +1,20 @@
+﻿apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-hostpath
+  namespace: audit-zone
+  labels:
+    app: insecure
+spec:
+  containers:
+    - name: app
+      image: alpine/curl
+      command: ["sleep", "3600"]
+      volumeMounts:
+        - name: host-fs
+          mountPath: /mnt/host-root
+  volumes:
+    - name: host-fs
+      hostPath:
+        path: /
+        type: Directory

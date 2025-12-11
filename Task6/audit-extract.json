@@ -1,0 +1,102 @@
+[
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "RequestResponse",
+    "auditID": "e46c8091-a12c-4352-84ab-4404d30af32d",
+    "stage": "RequestReceived",
+    "requestURI": "/api/v1/namespaces/kube-system/configmaps/kube-root-ca.crt",
+    "verb": "delete",
+    "user": {
+      "username": "minikube-user",
+      "groups": [
+        "system:masters",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=d7ffca353ec339bd73794f9c69b67289641d5c255703726b9d298303aa3f16c0"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "192.168.49.1"
+    ],
+    "userAgent": "kubectl.exe/v1.30.5 (windows/amd64) kubernetes/74e84a9",
+    "objectRef": {
+      "resource": "configmaps",
+      "namespace": "kube-system",
+      "name": "kube-root-ca.crt",
+      "apiVersion": "v1"
+    },
+    "requestReceivedTimestamp": "2025-12-11T20:26:45.948766Z",
+    "stageTimestamp": "2025-12-11T20:26:45.948766Z"
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "RequestResponse",
+    "auditID": "e46c8091-a12c-4352-84ab-4404d30af32d",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/kube-system/configmaps/kube-root-ca.crt",
+    "verb": "delete",
+    "user": {
+      "username": "minikube-user",
+      "groups": [
+        "system:masters",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=d7ffca353ec339bd73794f9c69b67289641d5c255703726b9d298303aa3f16c0"
+        ]
+      }
+    },
+    "impersonatedUser": {
+      "username": "admin",
+      "groups": [
+        "system:authenticated"
+      ]
+    },
+    "sourceIPs": [
+      "192.168.49.1"
+    ],
+    "userAgent": "kubectl.exe/v1.30.5 (windows/amd64) kubernetes/74e84a9",
+    "objectRef": {
+      "resource": "configmaps",
+      "namespace": "kube-system",
+      "name": "kube-root-ca.crt",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "configmaps \"kube-root-ca.crt\" is forbidden: User \"admin\" cannot delete resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+      "reason": "Forbidden",
+      "details": {
+        "name": "kube-root-ca.crt",
+        "kind": "configmaps"
+      },
+      "code": 403
+    },
+    "responseObject": {
+      "kind": "Status",
+      "apiVersion": "v1",
+      "metadata": {},
+      "status": "Failure",
+      "message": "configmaps \"kube-root-ca.crt\" is forbidden: User \"admin\" cannot delete resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+      "reason": "Forbidden",
+      "details": {
+        "name": "kube-root-ca.crt",
+        "kind": "configmaps"
+      },
+      "code": 403
+    },
+    "requestReceivedTimestamp": "2025-12-11T20:26:45.948766Z",
+    "stageTimestamp": "2025-12-11T20:26:45.949195Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "forbid",
+      "authorization.k8s.io/reason": ""
+    }
+  }
+]
