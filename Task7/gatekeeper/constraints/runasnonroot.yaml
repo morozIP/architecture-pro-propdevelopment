@@ -1,0 +1,12 @@
+﻿apiVersion: constraints.gatekeeper.sh/v1beta1
+kind: K8sPSPRunAsNonRoot
+metadata:
+  name: enforce-container-security
+spec:
+  match:
+    kinds:
+      - apiGroups: [""]
+        kinds: ["Pod"]
+    namespaces: ["audit-zone"]
+  parameters:
+    readOnlyRootFilesystemRequired: true
